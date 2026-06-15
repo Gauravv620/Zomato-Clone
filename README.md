@@ -41,10 +41,6 @@ Zomato is a online food ordering application, we made a clone (Tomato) of it usi
 | Yup   | Validation tool |
 | Yarn   | Package Manager tool |
 
-### To start the project use commands: (After cloning the project)
-
-1. yarn
-2. yarn run dev
 
 ## ScreenShots
 
@@ -73,6 +69,3 @@ Zomato is a online food ordering application, we made a clone (Tomato) of it usi
 <img src="Project Images/HotelOrderPage.png" />
 
 
-### Project Started Date: june, 11, 2022
-
-### Project Completed Date: july 19, 2022
